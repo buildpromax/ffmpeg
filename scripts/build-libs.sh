@@ -114,6 +114,16 @@ build_x264() {
 
 build_x265() {
     get_git_src x265 https://bitbucket.org/multicoreware/x265_git.git 4.1
+    # x265 4.1 的 CMakeLists 对 CMP0025/CMP0054 声明 OLD 行为, CMake 4.x
+    # (runner 镜像已带 4.4+/4.5) 移除了这两个 OLD 行为的支持, cmake_policy
+    # 直接报硬错误。按 x265-devel 官方修法把 OLD 翻成 NEW(行为差异仅在
+    # Apple Clang 标识与 if() 参数字面量解释, 对本交叉构建无影响)。
+    # CMAKE_POLICY_VERSION_MINIMUM / CMAKE_IGNORE_POLICY_VALUE 均无法
+    # 豁免(本地 cmake 4.5.1 实测), 只能改源码。
+    sed -i 's/cmake_policy(SET CMP0025 OLD)/cmake_policy(SET CMP0025 NEW)/; s/cmake_policy(SET CMP0054 OLD)/cmake_policy(SET CMP0054 NEW)/' \
+        "$SRC_DIR/x265/source/CMakeLists.txt"
+    grep -q 'CMP0025 OLD' "$SRC_DIR/x265/source/CMakeLists.txt" \
+        && warn "x265 CMP0025/CMP0054 补丁未命中(上游文件变化?), 继续原样构建"
     # arm(含 aarch64) 交叉汇编不可靠, 统一关闭; x86/x86_64 走 nasm
     local asm=ON
     case "$FFARCH" in arm|aarch64) asm=OFF ;; esac

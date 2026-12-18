@@ -120,6 +120,16 @@
 </details>
 
 <details>
+<summary>9.1</summary>
+
+| 变体 | 文件 | 大小 |
+|:--|:--|--:|
+| 标准 full(完整包) | [ffmpeg-9.1-android-x86_64-full.zip](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-android-x86_64-full.zip) | 100.3 MiB |
+| 标准 full(仅二进制) | [ffmpeg-9.1-android-x86_64-full-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-android-x86_64-full-binonly.zip) | 44.2 MiB |
+
+</details>
+
+<details>
 <summary>9.0.2</summary>
 
 | 变体 | 文件 | 大小 |
@@ -210,6 +220,16 @@
 | 标准 full(仅二进制) | [ffmpeg-master-20261028-64aeae98-musl-x86_64-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261028-64aeae98-musl-x86_64-full-binonly.tar.xz) | 39.0 MiB |
 | 精简 minimal(完整包) | [ffmpeg-master-20261028-64aeae98-musl-x86_64-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261028-64aeae98-musl-x86_64-minimal.tar.xz) | 31.7 MiB |
 | 精简 minimal(仅二进制) | [ffmpeg-master-20261028-64aeae98-musl-x86_64-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261028-64aeae98-musl-x86_64-minimal-binonly.tar.xz) | 20.5 MiB |
+
+</details>
+
+<details>
+<summary>9.1</summary>
+
+| 变体 | 文件 | 大小 |
+|:--|:--|--:|
+| 标准 full(完整包) | [ffmpeg-9.1-musl-x86_64-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-x86_64-full.tar.xz) | 68.3 MiB |
+| 标准 full(仅二进制) | [ffmpeg-9.1-musl-x86_64-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-x86_64-full-binonly.tar.xz) | 39.2 MiB |
 
 </details>
 

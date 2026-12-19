@@ -16,12 +16,12 @@
 
 | 变体 | 文件 | 大小 |
 |:--|:--|--:|
-| 全功能 ultimate(完整包) | [ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-ultimate.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-ultimate.zip) | 158.3 MiB |
-| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-ultimate-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-ultimate-binonly.zip) | 53.3 MiB |
-| 标准 full(完整包) | [ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-full.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-full.zip) | 100.1 MiB |
-| 标准 full(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-full-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-full-binonly.zip) | 41.5 MiB |
-| 精简 minimal(完整包) | [ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-minimal.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-minimal.zip) | 35.9 MiB |
-| 精简 minimal(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-minimal-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-arm64-v8a-minimal-binonly.zip) | 21.3 MiB |
+| 全功能 ultimate(完整包) | [ffmpeg-master-20261219-0fe27170-android-arm64-v8a-ultimate.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-arm64-v8a-ultimate.zip) | 158.3 MiB |
+| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-arm64-v8a-ultimate-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-arm64-v8a-ultimate-binonly.zip) | 53.3 MiB |
+| 标准 full(完整包) | [ffmpeg-master-20261219-0fe27170-android-arm64-v8a-full.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-arm64-v8a-full.zip) | 100.2 MiB |
+| 标准 full(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-arm64-v8a-full-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-arm64-v8a-full-binonly.zip) | 41.5 MiB |
+| 精简 minimal(完整包) | [ffmpeg-master-20261219-0fe27170-android-arm64-v8a-minimal.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-arm64-v8a-minimal.zip) | 35.9 MiB |
+| 精简 minimal(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-arm64-v8a-minimal-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-arm64-v8a-minimal-binonly.zip) | 21.3 MiB |
 
 </details>
 
@@ -77,12 +77,12 @@
 
 | 变体 | 文件 | 大小 |
 |:--|:--|--:|
-| 全功能 ultimate(完整包) | [ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-ultimate.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-ultimate.zip) | 129.0 MiB |
-| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-ultimate-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-ultimate-binonly.zip) | 46.6 MiB |
-| 标准 full(完整包) | [ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-full.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-full.zip) | 91.6 MiB |
-| 标准 full(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-full-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-full-binonly.zip) | 38.8 MiB |
-| 精简 minimal(完整包) | [ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-minimal.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-minimal.zip) | 34.1 MiB |
-| 精简 minimal(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-minimal-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-armeabi-v7a-minimal-binonly.zip) | 20.2 MiB |
+| 全功能 ultimate(完整包) | [ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-ultimate.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-ultimate.zip) | 129.1 MiB |
+| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-ultimate-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-ultimate-binonly.zip) | 46.6 MiB |
+| 标准 full(完整包) | [ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-full.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-full.zip) | 91.6 MiB |
+| 标准 full(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-full-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-full-binonly.zip) | 38.9 MiB |
+| 精简 minimal(完整包) | [ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-minimal.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-minimal.zip) | 34.2 MiB |
+| 精简 minimal(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-minimal-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-armeabi-v7a-minimal-binonly.zip) | 20.2 MiB |
 
 </details>
 
@@ -138,12 +138,12 @@
 
 | 变体 | 文件 | 大小 |
 |:--|:--|--:|
-| 全功能 ultimate(完整包) | [ffmpeg-master-20261218-ed4ee816-android-x86_64-ultimate.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86_64-ultimate.zip) | 173.4 MiB |
-| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-x86_64-ultimate-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86_64-ultimate-binonly.zip) | 60.3 MiB |
-| 标准 full(完整包) | [ffmpeg-master-20261218-ed4ee816-android-x86_64-full.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86_64-full.zip) | 101.4 MiB |
-| 标准 full(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-x86_64-full-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86_64-full-binonly.zip) | 44.9 MiB |
-| 精简 minimal(完整包) | [ffmpeg-master-20261218-ed4ee816-android-x86_64-minimal.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86_64-minimal.zip) | 38.9 MiB |
-| 精简 minimal(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-x86_64-minimal-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86_64-minimal-binonly.zip) | 23.1 MiB |
+| 全功能 ultimate(完整包) | [ffmpeg-master-20261219-0fe27170-android-x86_64-ultimate.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86_64-ultimate.zip) | 173.5 MiB |
+| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-x86_64-ultimate-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86_64-ultimate-binonly.zip) | 60.3 MiB |
+| 标准 full(完整包) | [ffmpeg-master-20261219-0fe27170-android-x86_64-full.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86_64-full.zip) | 101.5 MiB |
+| 标准 full(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-x86_64-full-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86_64-full-binonly.zip) | 44.9 MiB |
+| 精简 minimal(完整包) | [ffmpeg-master-20261219-0fe27170-android-x86_64-minimal.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86_64-minimal.zip) | 38.9 MiB |
+| 精简 minimal(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-x86_64-minimal-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86_64-minimal-binonly.zip) | 23.1 MiB |
 
 </details>
 
@@ -199,12 +199,12 @@
 
 | 变体 | 文件 | 大小 |
 |:--|:--|--:|
-| 全功能 ultimate(完整包) | [ffmpeg-master-20261218-ed4ee816-android-x86-ultimate.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86-ultimate.zip) | 144.9 MiB |
-| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-x86-ultimate-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86-ultimate-binonly.zip) | 54.9 MiB |
-| 标准 full(完整包) | [ffmpeg-master-20261218-ed4ee816-android-x86-full.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86-full.zip) | 91.3 MiB |
-| 标准 full(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-x86-full-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86-full-binonly.zip) | 42.7 MiB |
-| 精简 minimal(完整包) | [ffmpeg-master-20261218-ed4ee816-android-x86-minimal.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86-minimal.zip) | 39.9 MiB |
-| 精简 minimal(仅二进制) | [ffmpeg-master-20261218-ed4ee816-android-x86-minimal-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-android-x86-minimal-binonly.zip) | 24.0 MiB |
+| 全功能 ultimate(完整包) | [ffmpeg-master-20261219-0fe27170-android-x86-ultimate.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86-ultimate.zip) | 144.9 MiB |
+| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-x86-ultimate-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86-ultimate-binonly.zip) | 54.9 MiB |
+| 标准 full(完整包) | [ffmpeg-master-20261219-0fe27170-android-x86-full.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86-full.zip) | 91.4 MiB |
+| 标准 full(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-x86-full-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86-full-binonly.zip) | 42.7 MiB |
+| 精简 minimal(完整包) | [ffmpeg-master-20261219-0fe27170-android-x86-minimal.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86-minimal.zip) | 40.0 MiB |
+| 精简 minimal(仅二进制) | [ffmpeg-master-20261219-0fe27170-android-x86-minimal-binonly.zip](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-android-x86-minimal-binonly.zip) | 24.0 MiB |
 
 </details>
 
@@ -260,12 +260,12 @@
 
 | 变体 | 文件 | 大小 |
 |:--|:--|--:|
-| 全功能 ultimate(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-x86_64-ultimate.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-x86_64-ultimate.tar.xz) | 87.6 MiB |
-| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-x86_64-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-x86_64-ultimate-binonly.tar.xz) | 49.2 MiB |
-| 标准 full(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-x86_64-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-x86_64-full.tar.xz) | 69.1 MiB |
-| 标准 full(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-x86_64-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-x86_64-full-binonly.tar.xz) | 39.6 MiB |
-| 精简 minimal(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-x86_64-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-x86_64-minimal.tar.xz) | 32.7 MiB |
-| 精简 minimal(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-x86_64-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-x86_64-minimal-binonly.tar.xz) | 21.0 MiB |
+| 全功能 ultimate(完整包) | [ffmpeg-master-20261219-0fe27170-musl-x86_64-ultimate.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-x86_64-ultimate.tar.xz) | 88.4 MiB |
+| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-x86_64-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-x86_64-ultimate-binonly.tar.xz) | 49.3 MiB |
+| 标准 full(完整包) | [ffmpeg-master-20261219-0fe27170-musl-x86_64-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-x86_64-full.tar.xz) | 69.4 MiB |
+| 标准 full(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-x86_64-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-x86_64-full-binonly.tar.xz) | 39.6 MiB |
+| 精简 minimal(完整包) | [ffmpeg-master-20261219-0fe27170-musl-x86_64-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-x86_64-minimal.tar.xz) | 32.7 MiB |
+| 精简 minimal(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-x86_64-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-x86_64-minimal-binonly.tar.xz) | 21.0 MiB |
 
 </details>
 
@@ -321,12 +321,12 @@
 
 | 变体 | 文件 | 大小 |
 |:--|:--|--:|
-| 全功能 ultimate(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-aarch64-ultimate.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-aarch64-ultimate.tar.xz) | 79.6 MiB |
-| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-aarch64-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-aarch64-ultimate-binonly.tar.xz) | 43.7 MiB |
-| 标准 full(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-aarch64-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-aarch64-full.tar.xz) | 61.2 MiB |
-| 标准 full(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-aarch64-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-aarch64-full-binonly.tar.xz) | 34.3 MiB |
-| 精简 minimal(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-aarch64-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-aarch64-minimal.tar.xz) | 28.7 MiB |
-| 精简 minimal(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-aarch64-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-aarch64-minimal-binonly.tar.xz) | 18.4 MiB |
+| 全功能 ultimate(完整包) | [ffmpeg-master-20261219-0fe27170-musl-aarch64-ultimate.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-aarch64-ultimate.tar.xz) | 79.6 MiB |
+| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-aarch64-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-aarch64-ultimate-binonly.tar.xz) | 43.7 MiB |
+| 标准 full(完整包) | [ffmpeg-master-20261219-0fe27170-musl-aarch64-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-aarch64-full.tar.xz) | 61.2 MiB |
+| 标准 full(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-aarch64-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-aarch64-full-binonly.tar.xz) | 34.3 MiB |
+| 精简 minimal(完整包) | [ffmpeg-master-20261219-0fe27170-musl-aarch64-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-aarch64-minimal.tar.xz) | 28.7 MiB |
+| 精简 minimal(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-aarch64-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-aarch64-minimal-binonly.tar.xz) | 18.4 MiB |
 
 </details>
 
@@ -382,12 +382,12 @@
 
 | 变体 | 文件 | 大小 |
 |:--|:--|--:|
-| 全功能 ultimate(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-armv7-ultimate.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-armv7-ultimate.tar.xz) | 64.0 MiB |
-| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-armv7-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-armv7-ultimate-binonly.tar.xz) | 35.9 MiB |
-| 标准 full(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-armv7-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-armv7-full.tar.xz) | 54.5 MiB |
-| 标准 full(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-armv7-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-armv7-full-binonly.tar.xz) | 31.9 MiB |
-| 精简 minimal(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-armv7-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-armv7-minimal.tar.xz) | 26.3 MiB |
-| 精简 minimal(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-armv7-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-armv7-minimal-binonly.tar.xz) | 17.3 MiB |
+| 全功能 ultimate(完整包) | [ffmpeg-master-20261219-0fe27170-musl-armv7-ultimate.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-armv7-ultimate.tar.xz) | 64.1 MiB |
+| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-armv7-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-armv7-ultimate-binonly.tar.xz) | 35.9 MiB |
+| 标准 full(完整包) | [ffmpeg-master-20261219-0fe27170-musl-armv7-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-armv7-full.tar.xz) | 54.5 MiB |
+| 标准 full(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-armv7-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-armv7-full-binonly.tar.xz) | 31.9 MiB |
+| 精简 minimal(完整包) | [ffmpeg-master-20261219-0fe27170-musl-armv7-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-armv7-minimal.tar.xz) | 26.4 MiB |
+| 精简 minimal(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-armv7-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-armv7-minimal-binonly.tar.xz) | 17.3 MiB |
 
 </details>
 
@@ -400,7 +400,7 @@
 | 全功能 ultimate(仅二进制) | [ffmpeg-9.1-musl-armv7-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-armv7-ultimate-binonly.tar.xz) | 35.5 MiB |
 | 标准 full(完整包) | [ffmpeg-9.1-musl-armv7-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-armv7-full.tar.xz) | 54.0 MiB |
 | 标准 full(仅二进制) | [ffmpeg-9.1-musl-armv7-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-armv7-full-binonly.tar.xz) | 31.4 MiB |
-| 精简 minimal(完整包) | [ffmpeg-9.1-musl-armv7-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-armv7-minimal.tar.xz) | 25.8 MiB |
+| 精简 minimal(完整包) | [ffmpeg-9.1-musl-armv7-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-armv7-minimal.tar.xz) | 25.9 MiB |
 | 精简 minimal(仅二进制) | [ffmpeg-9.1-musl-armv7-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-armv7-minimal-binonly.tar.xz) | 16.9 MiB |
 
 </details>
@@ -443,12 +443,12 @@
 
 | 变体 | 文件 | 大小 |
 |:--|:--|--:|
-| 全功能 ultimate(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-riscv64-ultimate.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-riscv64-ultimate.tar.xz) | 78.1 MiB |
-| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-riscv64-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-riscv64-ultimate-binonly.tar.xz) | 36.2 MiB |
-| 标准 full(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-riscv64-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-riscv64-full.tar.xz) | 64.2 MiB |
-| 标准 full(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-riscv64-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-riscv64-full-binonly.tar.xz) | 31.2 MiB |
-| 精简 minimal(完整包) | [ffmpeg-master-20261218-ed4ee816-musl-riscv64-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-riscv64-minimal.tar.xz) | 33.3 MiB |
-| 精简 minimal(仅二进制) | [ffmpeg-master-20261218-ed4ee816-musl-riscv64-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261218-ed4ee816-musl-riscv64-minimal-binonly.tar.xz) | 18.8 MiB |
+| 全功能 ultimate(完整包) | [ffmpeg-master-20261219-0fe27170-musl-riscv64-ultimate.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-riscv64-ultimate.tar.xz) | 78.2 MiB |
+| 全功能 ultimate(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-riscv64-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-riscv64-ultimate-binonly.tar.xz) | 36.2 MiB |
+| 标准 full(完整包) | [ffmpeg-master-20261219-0fe27170-musl-riscv64-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-riscv64-full.tar.xz) | 64.2 MiB |
+| 标准 full(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-riscv64-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-riscv64-full-binonly.tar.xz) | 31.3 MiB |
+| 精简 minimal(完整包) | [ffmpeg-master-20261219-0fe27170-musl-riscv64-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-riscv64-minimal.tar.xz) | 33.5 MiB |
+| 精简 minimal(仅二进制) | [ffmpeg-master-20261219-0fe27170-musl-riscv64-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/latest/ffmpeg-master-20261219-0fe27170-musl-riscv64-minimal-binonly.tar.xz) | 18.8 MiB |
 
 </details>
 
@@ -461,7 +461,7 @@
 | 全功能 ultimate(仅二进制) | [ffmpeg-9.1-musl-riscv64-ultimate-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-riscv64-ultimate-binonly.tar.xz) | 35.6 MiB |
 | 标准 full(完整包) | [ffmpeg-9.1-musl-riscv64-full.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-riscv64-full.tar.xz) | 63.0 MiB |
 | 标准 full(仅二进制) | [ffmpeg-9.1-musl-riscv64-full-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-riscv64-full-binonly.tar.xz) | 30.6 MiB |
-| 精简 minimal(完整包) | [ffmpeg-9.1-musl-riscv64-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-riscv64-minimal.tar.xz) | 32.4 MiB |
+| 精简 minimal(完整包) | [ffmpeg-9.1-musl-riscv64-minimal.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-riscv64-minimal.tar.xz) | 32.5 MiB |
 | 精简 minimal(仅二进制) | [ffmpeg-9.1-musl-riscv64-minimal-binonly.tar.xz](https://github.com/buildpromax/ffmpeg/releases/download/ffmpeg-9.1/ffmpeg-9.1-musl-riscv64-minimal-binonly.tar.xz) | 18.2 MiB |
 
 </details>
